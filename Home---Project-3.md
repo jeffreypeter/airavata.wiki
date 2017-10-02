@@ -1,4 +1,4 @@
-# Project 3 - Dockerization of Airavata
+# Dockerization of Airavata
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2524)
 
 **Technologies:** Docker, Docker-compose
