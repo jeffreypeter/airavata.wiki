@@ -1,7 +1,11 @@
 # Project 3 - Dockerization of Airavata
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2524)
 
+**Technologies:** Docker, Docker-compose
+
 **Bocker:** Need more understanding on gfac and api-orch component to complete dockerization.
+
+**Next Milestone:** Include gfac & api-orch as part of docker-compose
 
 ### Current Status
 **10/02/2017**
