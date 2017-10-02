@@ -1,6 +1,9 @@
 # Project 3 - Dockerization of Airavata
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2524)
-### Current Status:
+
+**Bocker:** Need more understanding on gfac and api-orch component to complete dockerization.
+
+### Current Status
 **10/02/2017**
 * Have dockerized middleware java components.
 * Implemented developing **docker-compose** component for aiding rapid development.
@@ -18,13 +21,13 @@ git clone https://github.com/jeffreypeter/airavata.git
 ```
 cd airavata/dev-tools/docker/
 ```
-3. Execute Docker Compose testing
-```
-(optional - can be skipped if docker-compose already installed)
+3. (Optional) Installation of docker-compose.
+```sh
 sudo curl -L https://github.com/docker/compose/releases/download/1.16.1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
 docker-compose --version
 ```
+4. Docker Compose testing
 ```
 docker-compose up
 ```
