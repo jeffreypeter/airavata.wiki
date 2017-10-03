@@ -35,4 +35,5 @@ docker-compose --version
 ```
 docker-compose up
 ```
-
+### Output
+Build should be successful.
