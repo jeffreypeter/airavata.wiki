@@ -7,6 +7,9 @@
 
 **Next Milestone:** Include gfac & api-orch as part of docker-compose
 
+### Blocked - Clarification needed:
+1. Configuration for the creation of Exchanges on rabbitmq? (Run apiServer fails) 
+
 ### Current Status
 **10/02/2017**
 * Have dockerized middleware java components.
