@@ -9,6 +9,7 @@
 
 ### Blocked - Clarification needed:
 1. Configuration for the creation of Exchanges on rabbitmq? (Run apiServer fails) 
+Created a java rabbitmq client to test the docker rabbitmq - it worked. 
 
 ### Current Status
 **10/02/2017**
