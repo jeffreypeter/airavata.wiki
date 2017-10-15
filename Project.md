@@ -8,7 +8,7 @@
 **Next Milestone:** Include gfac & api-orch as part of docker-compose
 
 ### Blocked - Clarification needed:
-1. Configuration for the creation of Exchanges on rabbitmq? (Run apiServer fails) 
+1. Configuration for the creation of Exchanges on rabbitmq? (ApiServer fails to connect with docker rabbitmq) 
 Tested the docker rabbitmq with a java rabbitmq client - it worked. 
 
 ### Current Status
