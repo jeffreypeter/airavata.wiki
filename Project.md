@@ -21,6 +21,7 @@
 ### Blocked - Clarification needed:
 1. Configuration for the creation of Exchanges on rabbitmq? (ApiServer fails to connect with docker rabbitmq) 
 Tested the docker rabbitmq with a java rabbitmq client - it worked. 
+2. [ERROR] Security Manager class could not be found.(org.apache.airavata.service.security.SecurityManagerFactory.getSecurityManager)
 
 ### Testing
 1. Check out my current Repository
