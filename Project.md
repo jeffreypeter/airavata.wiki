@@ -3,15 +3,12 @@
 
 **Technologies:** Docker, Docker-compose
 
-**Bocker:** Need more understanding on gfac and api-orch component to complete dockerization.
-
-**Next Milestone:** Include gfac & api-orch as part of docker-compose
-
-### Blocked - Clarification needed:
-1. Configuration for the creation of Exchanges on rabbitmq? (ApiServer fails to connect with docker rabbitmq) 
-Tested the docker rabbitmq with a java rabbitmq client - it worked. 
-
 ### Current Status
+**16/02/2017**
+* Have orchestrated the local build and setup of dockers(Middleware, MariaDB, Zookeeper, RabbitMQ)
+* Have explored the feasibility of using dockers in the production environment.
+**Next Milestone:** Fixing warning runtime warnings and errors. Automate Service Discovery.
+
 **10/02/2017**
 * Have dockerized middleware java components.
 * Implemented developing **docker-compose** component for aiding rapid development.
@@ -19,6 +16,10 @@ Tested the docker rabbitmq with a java rabbitmq client - it worked.
 
 **09/25/2017**
 * Understood current ansible Scripts of airavata.
+
+### Blocked - Clarification needed:
+1. Configuration for the creation of Exchanges on rabbitmq? (ApiServer fails to connect with docker rabbitmq) 
+Tested the docker rabbitmq with a java rabbitmq client - it worked. 
 
 ### Testing
 1. Check out my current Repository
@@ -37,6 +38,8 @@ docker-compose --version
 ```
 4. Docker Compose testing
 ```
+docker-compose up -d
+(or) 
 docker-compose up
 ```
 ### Output
