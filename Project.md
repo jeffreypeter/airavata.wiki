@@ -6,7 +6,8 @@
 ### Current Status
 **16/02/2017**
 * Have orchestrated the local build and setup of dockers(Middleware, MariaDB, Zookeeper, RabbitMQ)
-* Have explored the feasibility of using dockers in the production environment.
+* Have explored the feasibility of using dockers in the production environment.  
+
 **Next Milestone:** Fixing warning runtime warnings and errors. Automate Service Discovery.
 
 **10/02/2017**
