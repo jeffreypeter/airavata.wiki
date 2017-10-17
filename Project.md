@@ -27,6 +27,7 @@ Tested the docker rabbitmq with a java rabbitmq client - it worked.
 1. Check out my current Repository
 ```
 git clone https://github.com/jeffreypeter/airavata.git
+git checkout develop
 ```
 2. Move to the Docker folder
 ```
