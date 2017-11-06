@@ -1,12 +1,22 @@
 ## Progress for Assignment 5
-- More documentation has been added on https://github.com/jeffreypeter/airavata/tree/develop/dev-tools/docker
-- Understood basics of Kafka architecture
-- Local Setup of Kafka. Reference https://github.com/ches/docker-kafka
+**Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2073)
 
-## Current Status
+
+**Pull:** [PR](https://github.com/apache/airavata/pull/127)
+
+
+### Current Status
+**06/10/2017**
+- Configured airavata to generate emit logs to Kafka
+- Local Setup of Kafka.
+
+**30/10/2017**
 - Understanding the Kafka implementation in airavata
+- Understood basics of Kafka architecture
 
-
+### Reference 
+- https://github.com/ches/docker-kafka
+- https://cwiki.apache.org/confluence/display/AIRAVATA/Tutorial+09+-+How+to+setup+centralized+logging+for+Airavata
 
 
  
