@@ -4,6 +4,7 @@
 
 **Pull:** [PR](https://github.com/apache/airavata/pull/127)
 
+**Documentation:** [README.md](https://github.com/jeffreypeter/airavata/tree/kafka/dev-tools/docker/kafka)
 
 ### Current Status
 **06/10/2017**
