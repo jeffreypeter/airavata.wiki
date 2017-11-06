@@ -8,6 +8,10 @@
 **Technologies:** Docker, Docker-compose
 
 ### Current Status
+**04/11/2017**
+* Security Manager class could not be found (org.apache.airavata.service.security.SecurityManagerFactory.getSecurityManager) - **Fixed**
+* Updated Documentation - [https://github.com/jeffreypeter/airavata/tree/develop/dev-tools/docker](https://github.com/jeffreypeter/airavata/blob/develop/dev-tools/docker/README.md)
+
 **16/02/2017**
 * Have orchestrated the local build and setup of dockers(Middleware, MariaDB, Zookeeper, RabbitMQ)
 * Have explored the feasibility of using dockers in the production environment.  
@@ -25,7 +29,7 @@
 ### Blocked - Clarification needed:
 1. Configuration for the creation of Exchanges on rabbitmq? (ApiServer fails to connect with docker rabbitmq) 
 Tested the docker rabbitmq with a java rabbitmq client - it worked. 
-2. [ERROR] Security Manager class could not be found.(org.apache.airavata.service.security.SecurityManagerFactory.getSecurityManager)
+2. Setup of DB fails in Orchestrator
 
 ### Testing
 1. Check out my current Repository
@@ -37,17 +41,3 @@ git checkout develop
 ```
 cd airavata/dev-tools/docker/
 ```
-3. (Optional) Installation of docker-compose.
-```sh
-sudo curl -L https://github.com/docker/compose/releases/download/1.16.1/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
-sudo chmod +x /usr/local/bin/docker-compose
-docker-compose --version
-```
-4. Docker Compose testing
-```
-docker-compose up -d
-(or) 
-docker-compose up
-```
-### Output
-Build should be successful.
