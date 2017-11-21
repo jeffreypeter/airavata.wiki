@@ -1,4 +1,4 @@
-## Progress for Assignment 5
+## Progress for Assignment 5 & 6
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2073)
 
 
@@ -7,7 +7,7 @@
 **Documentation:** [README.md](https://github.com/jeffreypeter/airavata/tree/kafka/dev-tools/docker/kafka)
 
 ### Current Status
-**20/10/2017**
+**13/10/2017**
 - Kafka ELK integration is complete
 - Configured airavata to emit logs which are collected by Kafka 
 - With Logstash integration, these logs can be analyzed using Kibana
