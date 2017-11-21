@@ -7,6 +7,11 @@
 **Documentation:** [README.md](https://github.com/jeffreypeter/airavata/tree/kafka/dev-tools/docker/kafka)
 
 ### Current Status
+**20/10/2017**
+- Kafka ELK integration is complete
+- Configured airavata to emit logs which are collected by Kafka 
+- With Logstash integration, these logs can be analyzed using Kibana
+
 **06/10/2017**
 - Configured airavata to generate emit logs to Kafka
 - Local Setup of Kafka.
