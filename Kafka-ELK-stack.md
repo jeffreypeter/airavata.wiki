@@ -5,7 +5,7 @@
 
 **Branch:** kafka
 
-## Status
+### Status
 - Completed the automation of setting up Kafka and ELK stack using Ansible
 
 ### Steps:
