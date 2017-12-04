@@ -5,6 +5,8 @@
 
 **Branch:** kafka
 
+**Documentation:** [Readme](https://github.com/jeffreypeter/airavata/blob/kafka/dev-tools/docker/kafka/README.md)
+
 ### Status
 - Completed the automation of setting up Kafka and ELK stack using Ansible
 
