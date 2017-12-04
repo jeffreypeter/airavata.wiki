@@ -1,7 +1,7 @@
 # Dockerization of Airavata
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2524)
 
-**Branch: ** develop
+**Branch:** develop
 
 **Pull:** [PR](https://github.com/apache/airavata/pull/127)
 
