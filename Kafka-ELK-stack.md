@@ -37,7 +37,7 @@ docker run --rm --interactive airavata/kafka kafka-console-producer.sh --topic t
 9. Create index and choose timestamp. THe resulting parsed log can be seen on the "Discover" Section.
 
 
-## Progress for Assignment 5 & 6
+## Progress for & 6
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2073)
 
 **Documentation:** [README.md](https://github.com/jeffreypeter/airavata/tree/kafka/dev-tools/docker/kafka)
@@ -48,6 +48,7 @@ docker run --rm --interactive airavata/kafka kafka-console-producer.sh --topic t
 - Configured airavata to emit logs which are collected by Kafka 
 - With Logstash integration, these logs can be analyzed using Kibana
 
+## **Assignment 5**
 **06/10/2017**
 - Configured airavata to generate emit logs to Kafka
 - Local Setup of Kafka.
