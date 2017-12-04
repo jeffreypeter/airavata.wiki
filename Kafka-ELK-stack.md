@@ -37,12 +37,7 @@ docker run --rm --interactive airavata/kafka kafka-console-producer.sh --topic t
 9. Create index and choose timestamp. THe resulting parsed log can be seen on the "Discover" Section.
 
 
-## Progress for & 6
-**Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2073)
-
-**Documentation:** [README.md](https://github.com/jeffreypeter/airavata/tree/kafka/dev-tools/docker/kafka)
-
-### Current Status
+## Assignment 6
 **13/10/2017**
 - Kafka ELK integration is complete
 - Configured airavata to emit logs which are collected by Kafka 
