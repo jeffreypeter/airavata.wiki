@@ -1,4 +1,4 @@
-# Assignment 7
+## Assignment 7
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2073)
 
 **Pull:** [PR](https://github.com/apache/airavata/pull/139)
