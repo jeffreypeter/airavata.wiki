@@ -10,16 +10,15 @@
 
 ### Current Status
 **04/11/2017**
-* Security Manager class could not be found (org.apache.airavata.service.security.SecurityManagerFactory.getSecurityManager) - **Fixed**
 * Updated Documentation - [https://github.com/jeffreypeter/airavata/tree/develop/dev-tools/docker](https://github.com/jeffreypeter/airavata/blob/develop/dev-tools/docker/README.md)
 
-**16/02/2017**
+**Assignment 4 - 16/02/2017**
 * Have orchestrated the local build and setup of dockers(Middleware, MariaDB, Zookeeper, RabbitMQ)
 * Have explored the feasibility of using dockers in the production environment.  
 
 **Next Milestone:** Fixing warning runtime warnings and errors. Automate Service Discovery.
 
-**10/02/2017**
+**Assignment 3 - 10/02/2017**
 * Have dockerized middleware java components.
 * Implemented developing **docker-compose** component for aiding rapid development.
 * Exploring Docker-swam for multi-host deployment and management.
