@@ -1,5 +1,8 @@
 # Assignment 7
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2073)
+
+**Pull:** [PR](https://github.com/apache/airavata/pull/139)
+
 ## Status
 - Completed the automation of setting up Kafka and ELK stack using Ansible
 
@@ -36,9 +39,6 @@ docker run --rm --interactive airavata/kafka kafka-console-producer.sh --topic t
 
 ## Progress for Assignment 5 & 6
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2073)
-
-
-**Pull:** [PR](https://github.com/apache/airavata/pull/139)
 
 **Documentation:** [README.md](https://github.com/jeffreypeter/airavata/tree/kafka/dev-tools/docker/kafka)
 
