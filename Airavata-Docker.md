@@ -1,6 +1,7 @@
 # Dockerization of Airavata
 **Issue:** [Jira](https://issues.apache.org/jira/browse/AIRAVATA-2524)
 
+**Branch: **develop
 
 **Pull:** [PR](https://github.com/apache/airavata/pull/127)
 
@@ -21,11 +22,6 @@
 
 **09/25/2017**
 * Understood current ansible Scripts of airavata.
-
-### Blocked - Clarification needed:
-1. Configuration for the creation of Exchanges on rabbitmq? (ApiServer fails to connect with docker rabbitmq) 
-Tested the docker rabbitmq with a java rabbitmq client - it worked. 
-2. Setup of DB fails in Orchestrator
 
 ### Testing
 1. Check out my current Repository
