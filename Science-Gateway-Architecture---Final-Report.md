@@ -12,13 +12,15 @@
 ## Containerize Airavata Module
 To improve availability, flexibility and CI efficiency can be improved by using container. Docker has adopted to containerize airavata. Docker makes it easier to create, deploy and run applications in containers. This can not only ensure the environment remains the same from development to production. Owing to the popularity of docker there is an increase in support for dockers in container provisioning services. Dockers can be integrated with provisioning systems such as Helios, Kubernetes and can also be provisioned through Ansible scripts.
 
+**Technologies:** Docker, Docker-compose
+
+**Documentation:** [Build instructions](https://github.com/jeffreypeter/airavata/tree/develop/dev-tools/docker)
+
 ### Multi Instance Airavata using containers
 
 
 
-**Documentation:** https://github.com/jeffreypeter/airavata/tree/develop/dev-tools/docker
 
-**Technologies:** Docker, Docker-compose
 
 ### **Assignment 4 - 16/02/2017**
 * Have orchestrated the local build and setup of dockers(Middleware, MariaDB, Zookeeper, RabbitMQ)
