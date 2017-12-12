@@ -35,33 +35,24 @@ To improve availability, flexibility and CI efficiency can be improved by using 
 ## Log Aggregation Using Kafka-ELK stack
 As Airavata has microservice architecture, the application would be greatly benefited by the centralized logging system. Currently, the logs are stored on the local machine. This makes it harder for debugging and analyzing issues. Logback logging framework supports Kafka appenders. Using this appender, the logs can be sent to Kafka through RPC calls. Kafka provides a coupling mechanism as well as a buffer for the logs. This logs can be pulled by the ELK stack for parsing and analyzing.
 
-**Documentation:** [Readme](https://github.com/jeffreypeter/airavata/blob/kafka/dev-tools/docker/kafka/README.md)
+**Documentation:** [Build Instructions](https://github.com/jeffreypeter/airavata/wiki/Kafka-ELK-stack)
 
 **Technologies:** Docker, Docker-compose, Ansible
 
+### Assignment 5
+- Understanding the Kafka implementation in airavata
+- Understood basics of Kafka architecture
+- Configured airavata to generate emit logs to Kafka
+- Local Setup of Kafka.
 
-- Completed the automation of setting up Kafka and ELK stack using Ansible
-
-
-## Assignment 6
-**13/10/2017**
+### Assignment 6
 - Kafka ELK integration is complete
 - Configured airavata to emit logs which are collected by Kafka 
 - With Logstash integration, these logs can be analyzed using Kibana
 
-## **Assignment 5**
-**06/10/2017**
-- Configured airavata to generate emit logs to Kafka
-- Local Setup of Kafka.
-
-**30/10/2017**
-- Understanding the Kafka implementation in airavata
-- Understood basics of Kafka architecture
+### Assignment 7
+- Provisioned ELK & Kafka Docker using Ansible scripts
 
 ### Reference 
 - https://github.com/ches/docker-kafka
 - https://cwiki.apache.org/confluence/display/AIRAVATA/Tutorial+09+-+How+to+setup+centralized+logging+for+Airavata
-
-
- 
-
