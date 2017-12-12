@@ -12,7 +12,7 @@
 ## Containerize Airavata Module
 To improve availability, flexibility and CI efficiency can be improved by using container. Docker has adopted to containerize airavata. Docker makes it easier to create, deploy and run applications in containers. This can not only ensure the environment remains the same from development to production. Owing to the popularity of docker there is an increase in support for dockers in container provisioning services. Dockers can be integrated with provisioning systems such as Helios, Kubernetes and can also be provisioned through Ansible scripts.
 
-**Technologies:** Docker, Docker-compose
+**Technologies:** Docker, Docker-compose, Ansible
 
 **Documentation:** [Build instructions](https://github.com/jeffreypeter/airavata/tree/develop/dev-tools/docker)
 
@@ -20,59 +20,27 @@ To improve availability, flexibility and CI efficiency can be improved by using 
 
 [[/images/arch.png|Architecture]]
 
+### Assignment 3
+* Learnt the current implementation of the ansible scripts.
+* Understood the underlying architecture of Airavata.
+* Created the pilot Airavata middleware docker
 
+### Assignment 4
+* Have orchestrated the local build and setup of dockers (Middleware, MariaDB, Zookeeper, RabbitMQ) using docker-compose
+* Explored the feasibility of using dockers in the production environment.  
 
-### **Assignment 4 - 16/02/2017**
-* Have orchestrated the local build and setup of dockers(Middleware, MariaDB, Zookeeper, RabbitMQ)
-* Have explored the feasibility of using dockers in the production environment.  
+### Future Implementation
+* Provisioning of docker using Kubernetes or Ansible
 
-**Next Milestone:** Fixing warning runtime warnings and errors. Automate Service Discovery.
-
-### **Assignment 3 - 10/02/2017**
-* Have dockerized middleware java components.
-* Implemented developing **docker-compose** component for aiding rapid development.
-* Exploring Docker-swam for multi-host deployment and management.
-
-**09/25/2017**
-* Understood current ansible Scripts of airavata.
-
-## Assignment 
-**Branch:** kafka
+## Log Aggregation Using Kafka-ELK stack
+As Airavata has microservice architecture, the application would be greatly benefited by the centralized logging system. Currently, the logs are stored on the local machine. This makes it harder for debugging and analyzing issues. Logback logging framework supports Kafka appenders. Using this appender, the logs can be sent to Kafka through RPC calls. Kafka provides a coupling mechanism as well as a buffer for the logs. This logs can be pulled by the ELK stack for parsing and analyzing.
 
 **Documentation:** [Readme](https://github.com/jeffreypeter/airavata/blob/kafka/dev-tools/docker/kafka/README.md)
 
-### Status
-- Completed the automation of setting up Kafka and ELK stack using Ansible
+**Technologies:** Docker, Docker-compose, Ansible
 
-### Steps:
-1. Check out the Kafka branch of Airavata 
-```
-git clone -b kafka https://github.com/jeffreypeter/airavata.git
-```
-2. Setup ansible-playbook on Centos 7 machine. [Installation](https://github.com/jeffreypeter/airavata/tree/kafka/dev-tools/ansible)
-3. Add the following line in /etc/ansible/hosts. (Optional) instead of localhost IP of remote system can be provided but public key of your current machine should be added to the authorized key list(/home/{{user}}/.ssh/authorized_keys).
-```
-[test-servers]
-localhost
-```
-4. Ensure that there is a "docker" group. As it is not created using ansible script
-5. Go to ansible folder and run the following commands.
-```
-cd airavata/dev-tools/ansible
-ansible-playbook kafka.yml --connection=local
-ansible-playbook kafka.yml (optional - in case of remote system)
-```
-6. Testing in a new terminal
-```
-KAFKA_IP=$(docker inspect --format '{{ .NetworkSettings.IPAddress }}' kafka)
-docker run --rm --interactive airavata/kafka kafka-console-producer.sh --topic test_all_logs --broker-list $KAFKA_IP:9092
-```
-7. Paste following in the same terminal to send message to Kafka
-```
-{"serverId":{"serverId":"149.165.169.78","hostName":"149.165.169.78","version":"airavata-0.16-1163-gbea07df","roles":["all"]},"message":"Listening to Profile Service Server clients ....","timestamp":"2017-11-14T02:42:49.373Z","level":"INFO","loggerName":"org.apache.airavata.service.profile.server.ProfileServiceServer","mdc":{},"threadName":"Thread-25"}
-```
-8. Open Browser - http://localhost:5601
-9. Create index and choose timestamp. THe resulting parsed log can be seen on the "Discover" Section.
+
+- Completed the automation of setting up Kafka and ELK stack using Ansible
 
 
 ## Assignment 6
