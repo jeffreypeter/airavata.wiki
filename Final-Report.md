@@ -38,7 +38,7 @@ As Airavata has microservice architecture, the application would be greatly bene
 
 **Documentation:** [Build Instructions](https://github.com/jeffreypeter/airavata/wiki/Kafka-ELK-stack)
 
-**Technologies:** Docker, Docker-compose, Ansible
+**Technologies:** Docker, Kafka, Ansible, Zookeeper, EKL Stack
 
 [[/images/log.png|Architecture]]
 
