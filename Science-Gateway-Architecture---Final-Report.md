@@ -39,6 +39,8 @@ As Airavata has microservice architecture, the application would be greatly bene
 
 **Technologies:** Docker, Docker-compose, Ansible
 
+[[/images/log.png|Architecture]]
+
 ### Assignment 5
 - Understanding the Kafka implementation in airavata
 - Understood basics of Kafka architecture
