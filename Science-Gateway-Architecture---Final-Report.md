@@ -17,7 +17,6 @@ To improve availability, flexibility and CI efficiency can be improved by using 
 **Documentation:** [Build instructions](https://github.com/jeffreypeter/airavata/tree/develop/dev-tools/docker)
 
 ### Multi Instance Airavata using containers
-
 [[/images/arch.png|Architecture]]
 
 ### Assignment 3
