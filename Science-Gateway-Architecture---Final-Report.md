@@ -18,7 +18,7 @@ To improve availability, flexibility and CI efficiency can be improved by using 
 
 ### Multi Instance Airavata using containers
 
-
+[[/images/arch.png|Architecture]]
 
 
 
